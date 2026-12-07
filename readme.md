@@ -50,36 +50,7 @@ E = mc²<br>
 </font> </p>
 
 ## Where to buy
-Mathpad is available now on [Crowd Supply](https://www.crowdsupply.com/summa-cogni/mathpad) and [Tindie](https://www.tindie.com/products/summacogni/mathpad-a-keypad-for-typing-math/).
-
-### Which site should I use?
-- In the US: buy from Crowd Supply.
-- Everywhere else: buy from Tindie. If Tindie does not ship to your country, or its shipping is high, Crowd Supply ships worldwide for a flat $18.
-
-### Why the price difference?
-Crowd Supply is a US-based reseller. Its price includes the US import tariff on its stock and its retail margin. 
-Tindie orders ship directly from Summa Cogni in Denmark, so buyers outside the US do not pay the US tariff. 
-In the US, Crowd Supply still works out cheaper: a parcel from Denmark has US import duty, a customs fee and 
-international shipping added at the border.
-
-
-## Compatibility
-Mathpad works on Windows 10 and 11, macOS 11 Big Sur and later, and Linux with IBus. Windows and Mac need a small, free 
-background program: [WinCompose](https://mathpad.summacogni.com/#/software-download?id=wincompose) on Windows and 
-[Mathpad Service](https://mathpad.summacogni.com/#/software-download?id=mathpad-service) on Mac.
-
-Several output modes are supported. Plaintext outputs standard Unicode symbols and can be used practically anywhere you can type regular text. LaTeX is 
-of course also supported, as well as the equation editors of Microsoft Office and LibreOffice.
-| Output mode                      | Supported |
-|----------------------------------|-----------|
-| Plaintext                        | ✅        |
-| LaTeX                            | ✅        |
-| Microsoft Office Equation Editor | ✅        |
-| LibreOffice Equation Editor      | ✅        |
-
-Mathpad works on all computers with Latin keyboard layouts. This includes nearly all western layouts, including 
-US ANSI, UK, French AZERTY, Dvorak, and many more. For a full list of all supported keyboard layouts, 
-see [this list](https://mathpad.summacogni.com/#/compatibility?id=supported-keyboard-layouts).
+See [Summa Cogni](https://www.summacogni.com/#buy) for up-to-date purchase options.
 
 ## Firmware releases
 Official releases are located in [releases](https://github.com/Summa-Cogni/Mathpad/releases). The most recent version can always be found [here](https://mathpad.summacogni.com/#/firmware-download).
