@@ -4,25 +4,25 @@
   <table border="0" cellspacing="0" cellpadding="0" style="border-collapse: collapse;">
     <tr>
       <td align="center" width="33%" style="border: none;">
-        <a href="https://mathpad.summacogni.com">
+        <a href="https://summacogni.com">
           <img src=".github/images/documentation_banner.svg" alt="Documentation">
         </a><br>
-        <p>Learn more about Mathpad with the 
-        <a href="https://mathpad.summacogni.com">Official Documentation</a>.</p>
+        <p>Learn more about Mathpad at 
+        <a href="https://summacogni.com">summacogni.com</a></p>
       </td>
       <td align="center" width="33%" style="border: none;">
         <a href="https://www.summacogni.com/forum/viewforum.php?f=3">
           <img src=".github/images/forum_banner.svg" alt="Forum">
         </a><br>
         <p>Chat with other users and ask your questions in the
-        <a href="https://www.summacogni.com/forum/viewforum.php?f=3">Forum</a>.</p>
+        <a href="https://www.summacogni.com/forum/viewforum.php?f=3">Forum</a></p>
       </td>
       <td align="center" width="33%" style="border: none;">
         <a href="https://x.com/SummaCogni">
           <img src=".github/images/x_banner.svg" alt="Twitter/X">
         </a><br>
         <p>Get the latest updates about Mathpad on
-        <a href="https://x.com/SummaCogni">Twitter/X</a>.</p>
+        <a href="https://x.com/SummaCogni">Twitter/X</a></p>
       </td>
     </tr>
   </table>
